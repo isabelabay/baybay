@@ -1,0 +1,11 @@
+body { display:flex; flex-direction: column; 
+    align-items: center;
+    background-image: url("https://www.topensandoemviajar.com/wp-content/uploads/2021/02/por-sol-salvador-farol-barra.jpg");
+}
+    
+#formulario_mural {
+    height: 400px;
+    width: 400px;
+    background-color: rgb(255, 219, 111);
+
+}
